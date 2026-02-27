@@ -1,0 +1,27 @@
+:root {
+  --bg-light: #ffffff;
+  --bg-dark: #0f172a;
+  --text-light: #1e293b;
+  --text-dark: #e5e7eb;
+  --primary: #8b5cf6;
+  --primary-hover: #7c3aed;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: var(--bg-dark);
+    --text-primary: var(--text-dark);
+    --primary: #a78bfa;
+    --primary-hover: #c4b5fd;
+  }
+}
+
+.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+.light {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+}
